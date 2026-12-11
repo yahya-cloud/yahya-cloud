@@ -7,7 +7,7 @@
   <a href="mailto:yahya01work@gmail.com">Email</a>
 </p>
 
-<p>I build web applications for product and industrial teams, and I am completing an M.Sc. in Artificial Intelligence at Brandenburg University of Technology Cottbus–Senftenberg, with graduation expected in January 2027. From July 2024 to October 2026 I worked as a software developer (working student) at Siemens in Berlin, on factory quality assurance and machine documentation software piloted across Siemens factories.</p>
+<p>I build web applications for product and industrial teams, and I am completing an M.Sc. in Artificial Intelligence at Brandenburg University of Technology Cottbus–Senftenberg, with graduation expected in January 2027. From July 2024 I am working as a software developer (working student) at Siemens in Berlin, on factory quality assurance and machine documentation software piloted across Siemens factories.</p>
 
 <h2>Experience</h2>
 
