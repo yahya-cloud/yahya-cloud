@@ -12,7 +12,7 @@
 <h2>Experience</h2>
 
 <h3>Siemens — Software Developer, Working Student</h3>
-<p><strong>Berlin · July 2024 – October 2026</strong></p>
+<p><strong>Berlin · July 2024 – Present </strong></p>
 <ul>
   <li>Contributed to the frontend of a factory-orders quality assurance application piloted across 10 Siemens factories, including two in Germany.</li>
   <li>Refactored a legacy frontend into a domain-driven architecture, with clearer structure and state management.</li>
