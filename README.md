@@ -30,6 +30,10 @@
 
 <h2>Top Projects</h2>
 
+<h3><a href="https://github.com/yahya-cloud/file-validation">File Validation (npm package)</a></h3>
+<p>An npm package for checking CSV uploads in React. It gives you a drop-zone component that matches the column headers, checks every row against your schema, and runs your upload only when the file passes.
+<br>TypeScript, Storybook</p>
+
 <h3><a href="https://github.com/yahya-cloud/Handpick-Drusens">Handpick Drusen</a></h3>
 <p>A tool for labeling drusen in retinal fundus images. It finds the optic disc, builds drusen candidates, and lets you mark the ones that are drusen.<br>Python</p>
 
